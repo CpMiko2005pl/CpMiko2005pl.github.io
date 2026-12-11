@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cpmiko2005pl.github.io/sitemap.xml

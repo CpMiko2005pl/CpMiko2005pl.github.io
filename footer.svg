@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="niech nasza bajka trwa">
+<title>niech nasza bajka trwa · szpont ai</title>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00f0ff"/><stop offset=".5" stop-color="#a855f7"/><stop offset="1" stop-color="#ff2bd6"/></linearGradient><filter id="gl" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<style>.w{animation:wv linear infinite}@keyframes wv{to{transform:translateX(-600px)}}.t{animation:br 4s ease-in-out infinite}@keyframes br{0%,100%{opacity:.55}50%{opacity:1}}</style>
+<path class="w" style="animation-duration:12s" d="M0 90 Q75 72 150 90 T300 90 Q375 72 450 90 T600 90 Q675 72 750 90 T900 90 Q975 72 1050 90 T1200 90 Q1275 72 1350 90 T1500 90 Q1575 72 1650 90 T1800 90 V140 H0Z" fill="url(#g)" opacity="0.25"/>
+<path class="w" style="animation-duration:8s" d="M0 100 Q75 88 150 100 T300 100 Q375 88 450 100 T600 100 Q675 88 750 100 T900 100 Q975 88 1050 100 T1200 100 Q1275 88 1350 100 T1500 100 Q1575 88 1650 100 T1800 100 V140 H0Z" fill="url(#g)" opacity="0.35"/>
+<path class="w" style="animation-duration:5s" d="M0 112 Q75 104 150 112 T300 112 Q375 104 450 112 T600 112 Q675 104 750 112 T900 112 Q975 104 1050 112 T1200 112 Q1275 104 1350 112 T1500 112 Q1575 104 1650 112 T1800 112 V140 H0Z" fill="url(#g)" opacity="0.6"/>
+<text class="t" x="600" y="54" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="22" letter-spacing="6" fill="url(#g)" filter="url(#gl)">✦ NIECH NASZA BAJKA TRWA ✦</text>
+</svg>

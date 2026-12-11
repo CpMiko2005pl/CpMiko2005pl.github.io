@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="terminal: whoami, stack, szpont ai">
+<title>terminal · whoami · szpont_ai --mode=bajka</title>
+<style>.p{fill:#ff2bd6}.c{fill:#e2e8f0}.o{fill:#7dd3fc}.k{fill:#a3e635}.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff2bd6"/><stop offset="1" stop-color="#00f0ff"/></linearGradient>
+<clipPath id="c0"><rect x="191" y="60" height="24" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0294;0.0338;0.0381;0.0425;0.0469;0.0513;0.9812;1" values="0;10;19;29;38;48;58;0;0"/></rect></clipPath>
+<clipPath id="c2"><rect x="191" y="120" height="24" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1244;0.1288;0.1331;0.1375;0.1419;0.1462;0.1506;0.155;0.1594;0.1638;0.1681;0.1725;0.1769;0.9812;1" values="0;10;19;29;38;48;58;67;77;86;96;106;115;125;0;0"/></rect></clipPath>
+<clipPath id="c4"><rect x="191" y="180" height="24" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.25;0.2544;0.2588;0.2631;0.2675;0.2719;0.2762;0.2806;0.285;0.2894;0.2938;0.2981;0.3025;0.3069;0.3113;0.3156;0.32;0.3244;0.3287;0.3331;0.3375;0.3419;0.3463;0.3506;0.9812;1" values="0;10;19;29;38;48;58;67;77;86;96;106;115;125;134;144;154;163;173;182;192;202;211;221;230;0;0"/></rect></clipPath>
+</defs>
+<rect x="1" y="1" width="898" height="298" rx="14" fill="#0b0716" stroke="url(#g)" stroke-width="2"/>
+<rect x="1" y="1" width="898" height="36" rx="14" fill="#160c2b"/><rect x="1" y="24" width="898" height="13" fill="#160c2b"/>
+<circle cx="24" cy="19" r="6" fill="#ff5f57"/>
+<circle cx="44" cy="19" r="6" fill="#febc2e"/>
+<circle cx="64" cy="19" r="6" fill="#28c840"/>
+<text x="450.0" y="24" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="13" fill="#94a3b8">bagno — szpont_ai — 80×24</text>
+<g font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="16" xml:space="preserve">
+<text x="28" y="76" class="p" opacity="0" textLength="163" lengthAdjust="spacingAndGlyphs">mikolaj@bagno:~$ <animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0063;0.9812;1" values="0;1;0;0"/></text>
+<text x="191" y="76" class="c" textLength="58" lengthAdjust="spacingAndGlyphs" clip-path="url(#c0)">whoami</text>
+<text x="28" y="106" class="o" opacity="0">Mikołaj Staniaszek · student Politechniki Białostockiej<animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0825;0.9812;1" values="0;1;0;0"/></text>
+<text x="28" y="136" class="p" opacity="0" textLength="163" lengthAdjust="spacingAndGlyphs">mikolaj@bagno:~$ <animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1012;0.9812;1" values="0;1;0;0"/></text>
+<text x="191" y="136" class="c" textLength="125" lengthAdjust="spacingAndGlyphs" clip-path="url(#c2)">cat stack.txt</text>
+<text x="28" y="166" class="o" opacity="0">Unity/C# · Electron/JS · Swift/SwiftUI · Python · Java/Spring<animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2081;0.9812;1" values="0;1;0;0"/></text>
+<text x="28" y="196" class="p" opacity="0" textLength="163" lengthAdjust="spacingAndGlyphs">mikolaj@bagno:~$ <animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2269;0.9812;1" values="0;1;0;0"/></text>
+<text x="191" y="196" class="c" textLength="230" lengthAdjust="spacingAndGlyphs" clip-path="url(#c4)">./szpont_ai --mode=bajka</text>
+<g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.3819;0.9812;1" values="0;1;0;0"/><rect x="28" y="212" width="300" height="16" rx="3" fill="none" stroke="#a3e635" stroke-opacity=".6"/><rect x="30" y="214" height="12" rx="2" fill="#a3e635" width="0"><animate attributeName="width" dur="16s" repeatCount="indefinite" keyTimes="0;0.3819;0.4819;1" values="0;0;296;296"/></rect><text x="342" y="226" class="k">100%  niech nasza bajka trwa ✦</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5319;0.9812;1" values="0;1;0;0"/><text x="28" y="256" class="p" textLength="163" lengthAdjust="spacingAndGlyphs">mikolaj@bagno:~$ </text><rect class="cur" x="191" y="242" width="10" height="18" fill="#00f0ff"/></g>
+</g></svg>

@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Mikołaj Staniaszek · CpMiko2005pl · niech nasza bajka trwa">
+<title>Mikołaj Staniaszek · CpMiko2005pl · niech nasza bajka trwa · szpont ai</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05010d"/><stop offset=".55" stop-color="#10031f"/><stop offset="1" stop-color="#030b1a"/></linearGradient>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#00f0ff"/><stop offset=".35" stop-color="#a855f7"/><stop offset=".7" stop-color="#ff2bd6"/><stop offset="1" stop-color="#00f0ff"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;0 0;-1 0" dur="8s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="tg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff2bd6"/><stop offset="1" stop-color="#00f0ff"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+<filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glow2" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".035"/></pattern>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient>
+<clipPath id="frame"><rect width="1200" height="360" rx="18"/></clipPath>
+<clipPath id="ty0"><rect x="64" y="216" height="32" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0;0.004;0.007;0.011;0.015;0.019;0.022;0.026;0.03;0.033;0.037;0.041;0.044;0.048;0.052;0.056;0.059;0.063;0.067;0.07;0.074;0.078;0.081;0.085;0.089;0.201;0.203;0.204;0.206;0.207;0.208;0.21;0.211;0.213;0.214;0.215;0.217;0.218;0.219;0.221;0.222;0.224;0.225;0.226;0.228;0.229;0.231;0.232;0.233;1.0" values="0;13;26;40;53;66;79;92;106;119;132;145;158;172;185;198;211;224;238;251;264;277;290;304;317;304;290;277;264;251;238;224;211;198;185;172;158;145;132;119;106;92;79;66;53;40;26;13;0;0"/></rect></clipPath>
+<clipPath id="ty1"><rect x="64" y="216" height="32" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0;0.254;0.258;0.262;0.266;0.27;0.274;0.278;0.282;0.286;0.29;0.294;0.298;0.303;0.307;0.311;0.315;0.319;0.323;0.327;0.331;0.335;0.339;0.452;0.453;0.455;0.456;0.458;0.459;0.461;0.462;0.464;0.465;0.467;0.468;0.47;0.471;0.473;0.474;0.476;0.477;0.479;0.48;0.482;0.483;1.0" values="0;13;26;40;53;66;79;92;106;119;132;145;158;172;185;198;211;224;238;251;264;277;290;277;264;251;238;224;211;198;185;172;158;145;132;119;106;92;79;66;53;40;26;13;0;0"/></rect></clipPath>
+<clipPath id="ty2"><rect x="64" y="216" height="32" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0;0.503;0.506;0.509;0.512;0.515;0.518;0.521;0.525;0.528;0.531;0.534;0.537;0.54;0.543;0.546;0.549;0.552;0.555;0.558;0.561;0.564;0.567;0.57;0.574;0.577;0.58;0.583;0.586;0.589;0.701;0.702;0.703;0.705;0.706;0.707;0.708;0.709;0.71;0.711;0.713;0.714;0.715;0.716;0.717;0.718;0.72;0.721;0.722;0.723;0.724;0.725;0.726;0.728;0.729;0.73;0.731;0.732;0.733;1.0" values="0;13;26;40;53;66;79;92;106;119;132;145;158;172;185;198;211;224;238;251;264;277;290;304;317;330;343;356;370;383;370;356;343;330;317;304;290;277;264;251;238;224;211;198;185;172;158;145;132;119;106;92;79;66;53;40;26;13;0;0"/></rect></clipPath>
+<clipPath id="ty3"><rect x="64" y="216" height="32" width="0"><animate attributeName="width" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0;0.753;0.756;0.759;0.762;0.765;0.768;0.771;0.775;0.778;0.781;0.784;0.787;0.79;0.793;0.796;0.799;0.802;0.805;0.808;0.811;0.814;0.817;0.82;0.824;0.827;0.83;0.833;0.836;0.839;0.951;0.952;0.953;0.955;0.956;0.957;0.958;0.959;0.96;0.961;0.963;0.964;0.965;0.966;0.967;0.968;0.97;0.971;0.972;0.973;0.974;0.975;0.976;0.978;0.979;0.98;0.981;0.982;0.983;1.0" values="0;13;26;40;53;66;79;92;106;119;132;145;158;172;185;198;211;224;238;251;264;277;290;304;317;330;343;356;370;383;370;356;343;330;317;304;290;277;264;251;238;224;211;198;185;172;158;145;132;119;106;92;79;66;53;40;26;13;0;0"/></rect></clipPath>
+</defs>
+<style>
+.st{animation:tw 3s ease-in-out infinite}.s1{animation-duration:4.3s;animation-delay:-1s}.s2{animation-duration:2.2s;animation-delay:-.6s}.s3{animation-duration:5s;animation-delay:-2s}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.b1{animation:f1 14s ease-in-out infinite alternate}
+.b2{animation:f2 17s ease-in-out infinite alternate}
+.b3{animation:f3 11s ease-in-out infinite alternate}
+@keyframes f1{to{transform:translate(260px,60px)}}
+@keyframes f2{to{transform:translate(-240px,-50px)}}
+@keyframes f3{to{transform:translate(120px,-70px)}}
+.mz{stroke-dasharray:3000;stroke-dashoffset:3000;animation:draw 4s ease-out forwards,pulse 4s ease-in-out 4s infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:.95}}
+.sol{stroke-dasharray:1580;stroke-dashoffset:1580;animation:sol 9s linear 1.5s infinite}
+@keyframes sol{0%{stroke-dashoffset:1580;opacity:1}80%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.gc{animation:gc 5s steps(1) infinite}
+.gm{animation:gm 5s steps(1) infinite}
+@keyframes gc{0%,88%,100%{transform:translate(0,0);opacity:0}89%{transform:translate(-5px,1px);opacity:.8}91%{transform:translate(4px,-2px);opacity:.8}93%{transform:translate(-2px,0);opacity:.6}95%{opacity:0}}
+@keyframes gm{0%,88%,100%{transform:translate(0,0);opacity:0}89%{transform:translate(5px,-1px);opacity:.8}91%{transform:translate(-4px,2px);opacity:.8}93%{transform:translate(3px,1px);opacity:.6}95%{opacity:0}}
+.ti{animation:fl 5s steps(1) infinite}
+@keyframes fl{0%,89%,94%,100%{opacity:1}90%{opacity:.4}92%{opacity:.85}}
+.cur{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.mq{animation:mq 30s linear infinite}
+@keyframes mq{to{transform:translateX(-2107px)}}
+.in{opacity:0;animation:in 1.2s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.c rect{fill:none;stroke:#00f0ff;stroke-opacity:.6}.c text{fill:#00f0ff}.h rect{fill:none;stroke:#ff2bd6;stroke-opacity:.8}.h text{fill:#ff2bd6}
+.sweep{animation:sw 6s ease-in-out infinite}
+@keyframes sw{0%{transform:translateX(-300px)}60%,100%{transform:translateX(1500px)}}
+</style>
+<g clip-path="url(#frame)">
+<rect width="1200" height="360" fill="url(#bg)"/>
+<g filter="url(#blur)" opacity=".55"><circle class="b1" cx="180" cy="80" r="140" fill="#7c3aed"/><circle class="b2" cx="900" cy="300" r="160" fill="#ff2bd6" opacity=".6"/><circle class="b3" cx="560" cy="200" r="120" fill="#00d5ff" opacity=".45"/></g>
+<g opacity=".18" stroke="#a855f7" stroke-width="1">
+<path d="M0 360L390 250"/>
+<path d="M60 360L411 250"/>
+<path d="M120 360L432 250"/>
+<path d="M180 360L453 250"/>
+<path d="M240 360L474 250"/>
+<path d="M300 360L495 250"/>
+<path d="M360 360L516 250"/>
+<path d="M420 360L537 250"/>
+<path d="M480 360L558 250"/>
+<path d="M540 360L579 250"/>
+<path d="M600 360L600 250"/>
+<path d="M660 360L621 250"/>
+<path d="M720 360L642 250"/>
+<path d="M780 360L663 250"/>
+<path d="M840 360L684 250"/>
+<path d="M900 360L705 250"/>
+<path d="M960 360L726 250"/>
+<path d="M1020 360L747 250"/>
+<path d="M1080 360L768 250"/>
+<path d="M1140 360L789 250"/>
+<path d="M1200 360L810 250"/>
+<path d="M0 262H1200"/>
+<path d="M0 278H1200"/>
+<path d="M0 300H1200"/>
+<path d="M0 330H1200"/>
+</g>
+<g fill="#fff">
+<circle class="st s1" cx="971" cy="197" r="1.6"/>
+<circle class="st s3" cx="895" cy="70" r="1"/>
+<circle class="st s1" cx="433" cy="91" r="0.8"/>
+<circle class="st s2" cx="479" cy="121" r="1.2"/>
+<circle class="st s0" cx="137" cy="197" r="1.6"/>
+<circle class="st s2" cx="540" cy="62" r="1.6"/>
+<circle class="st s2" cx="453" cy="110" r="0.6"/>
+<circle class="st s0" cx="94" cy="64" r="0.6"/>
+<circle class="st s0" cx="262" cy="248" r="1.6"/>
+<circle class="st s3" cx="857" cy="249" r="1.2"/>
+<circle class="st s2" cx="45" cy="11" r="0.6"/>
+<circle class="st s3" cx="853" cy="133" r="0.6"/>
+<circle class="st s1" cx="891" cy="152" r="1.6"/>
+<circle class="st s0" cx="986" cy="55" r="1"/>
+<circle class="st s1" cx="1163" cy="120" r="1.6"/>
+<circle class="st s0" cx="787" cy="124" r="0.8"/>
+<circle class="st s1" cx="560" cy="78" r="1"/>
+<circle class="st s0" cx="235" cy="123" r="0.8"/>
+<circle class="st s0" cx="724" cy="195" r="0.6"/>
+<circle class="st s0" cx="661" cy="185" r="1.6"/>
+<circle class="st s0" cx="984" cy="40" r="0.8"/>
+<circle class="st s0" cx="1186" cy="138" r="1"/>
+<circle class="st s2" cx="950" cy="223" r="0.8"/>
+<circle class="st s0" cx="348" cy="82" r="0.8"/>
+<circle class="st s3" cx="1161" cy="62" r="0.6"/>
+<circle class="st s0" cx="1161" cy="101" r="1"/>
+<circle class="st s3" cx="444" cy="47" r="1.6"/>
+<circle class="st s2" cx="782" cy="84" r="1"/>
+<circle class="st s0" cx="717" cy="42" r="0.8"/>
+<circle class="st s2" cx="922" cy="156" r="0.6"/>
+<circle class="st s1" cx="683" cy="116" r="0.6"/>
+<circle class="st s1" cx="815" cy="28" r="0.6"/>
+<circle class="st s3" cx="41" cy="110" r="1"/>
+<circle class="st s2" cx="677" cy="156" r="1.2"/>
+<circle class="st s2" cx="1113" cy="6" r="0.6"/>
+<circle class="st s1" cx="676" cy="39" r="1.2"/>
+<circle class="st s0" cx="1197" cy="47" r="1"/>
+<circle class="st s0" cx="673" cy="15" r="0.6"/>
+<circle class="st s0" cx="886" cy="173" r="1.2"/>
+<circle class="st s3" cx="263" cy="119" r="1.2"/>
+<circle class="st s1" cx="38" cy="156" r="1.6"/>
+<circle class="st s3" cx="755" cy="86" r="1.2"/>
+<circle class="st s0" cx="618" cy="22" r="1.6"/>
+<circle class="st s3" cx="66" cy="21" r="0.8"/>
+<circle class="st s2" cx="913" cy="117" r="0.6"/>
+<circle class="st s1" cx="214" cy="192" r="0.8"/>
+<circle class="st s2" cx="822" cy="14" r="0.6"/>
+<circle class="st s1" cx="127" cy="67" r="1.6"/>
+<circle class="st s3" cx="314" cy="150" r="0.6"/>
+<circle class="st s3" cx="549" cy="18" r="0.8"/>
+<circle class="st s3" cx="465" cy="205" r="1"/>
+<circle class="st s2" cx="769" cy="101" r="1"/>
+<circle class="st s3" cx="131" cy="191" r="0.8"/>
+<circle class="st s0" cx="523" cy="218" r="1.2"/>
+<circle class="st s1" cx="581" cy="126" r="0.6"/>
+</g>
+<g filter="url(#glow2)"><path class="mz" d="M790 44v32M790 76h32M790 76v32M790 108v32M790 140v32M790 172v32M790 204v32M790 236v32M790 268h32M822 44h32M822 76v32M822 108v32M822 140h32M822 140v32M822 172v32M822 204v32M822 268h32M854 44h32M854 44v32M854 76h32M854 76v32M854 140h32M854 172v32M854 204v32M854 236h32M854 268h32M886 44h32M886 76h32M886 108h32M886 108v32M886 172v32M886 204h32M886 236h32M886 268h32M918 44h32M918 76h32M918 108v32M918 140v32M918 172v32M918 204h32M918 236v32M918 268h32M950 44h32M950 76v32M950 108v32M950 140v32M950 172h32M950 204v32M950 236h32M950 268h32M982 44h32M982 76h32M982 76v32M982 108h32M982 108v32M982 172h32M982 172v32M982 236h32M982 268h32M1014 44h32M1014 108h32M1014 140v32M1014 204h32M1014 204v32M1014 268h32M1046 44h32M1046 44v32M1046 108h32M1046 108v32M1046 140v32M1046 172v32M1046 204v32M1046 268h32M1078 44h32M1078 76h32M1078 76v32M1078 108v32M1078 140v32M1078 204h32M1078 204v32M1078 236h32M1078 268h32M1110 44h32M1110 76v32M1110 108h32M1110 140h32M1110 140v32M1110 172h32M1110 172v32M1110 268h32M1142 44h32M1142 44v32M1174 44v32M1174 76v32M1174 108v32M1142 140h32M1174 140v32M1174 172v32M1142 204v32M1174 204v32M1142 236v32M1142 268h32" fill="none" stroke="#00f0ff" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+<path class="sol" d="M806 30 L806 60 L838 60 L838 92 L838 124 L870 124 L870 92 L902 92 L934 92 L934 124 L934 156 L934 188 L966 188 L966 220 L998 220 L998 188 L1030 188 L1030 156 L1030 124 L998 124 L998 156 L966 156 L966 124 L966 92 L966 60 L998 60 L1030 60 L1030 92 L1062 92 L1062 60 L1094 60 L1126 60 L1126 92 L1158 92 L1158 124 L1126 124 L1094 124 L1094 156 L1094 188 L1062 188 L1062 220 L1062 252 L1094 252 L1126 252 L1126 220 L1126 188 L1158 188 L1158 220 L1158 252 L1184 252" fill="none" stroke="#ff2bd6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle r="6" fill="#fff"><animateMotion dur="9s" begin="1.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.8;1" calcMode="linear" path="M806 30 L806 60 L838 60 L838 92 L838 124 L870 124 L870 92 L902 92 L934 92 L934 124 L934 156 L934 188 L966 188 L966 220 L998 220 L998 188 L1030 188 L1030 156 L1030 124 L998 124 L998 156 L966 156 L966 124 L966 92 L966 60 L998 60 L1030 60 L1030 92 L1062 92 L1062 60 L1094 60 L1126 60 L1126 92 L1158 92 L1158 124 L1126 124 L1094 124 L1094 156 L1094 188 L1062 188 L1062 220 L1062 252 L1094 252 L1126 252 L1126 220 L1126 188 L1158 188 L1158 220 L1158 252 L1184 252"/></circle></g>
+<text x="790" y="296" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="13" fill="#7dd3fc" opacity=".7" letter-spacing="2">LABYRINTH_OF_ENDLESS · seed 2005</text>
+<g class="in">
+<text x="62" y="70" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="15" fill="#a5b4fc" letter-spacing="4">// HELLO WORLD, TU</text>
+</g>
+<g class="gc" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="900" fill="#00f0ff"><text x="60" y="132" font-size="64" letter-spacing="3">MIKOŁAJ</text><text x="60" y="194" font-size="64" letter-spacing="3">STANIASZEK</text></g>
+<g class="gm" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="900" fill="#ff2bd6"><text x="60" y="132" font-size="64" letter-spacing="3">MIKOŁAJ</text><text x="60" y="194" font-size="64" letter-spacing="3">STANIASZEK</text></g>
+<g class="ti" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-weight="900" fill="url(#tg)" filter="url(#glow)"><text x="60" y="132" font-size="64" letter-spacing="3">MIKOŁAJ</text><text x="60" y="194" font-size="64" letter-spacing="3">STANIASZEK</text></g>
+<text x="44" y="238" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="22" fill="#ff2bd6" font-weight="700">&gt;</text>
+<text x="64" y="238" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="22" fill="#e9d5ff" textLength="316.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#ty0)">niech nasza bajka trwa ✦</text>
+<text x="64" y="238" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="22" fill="#e9d5ff" textLength="290.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#ty1)">szpont ai · loading...</text>
+<text x="64" y="238" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="22" fill="#e9d5ff" textLength="382.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#ty2)">unity · c# · electron · swift</text>
+<text x="64" y="238" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="22" fill="#e9d5ff" textLength="382.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#ty3)">gry, odtwarzacze, IDE i chaos</text>
+<rect class="cur" y="219" width="12" height="24" fill="#00f0ff" x="66"><animate attributeName="x" dur="18.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0.0;0.004;0.007;0.011;0.015;0.019;0.022;0.026;0.03;0.033;0.037;0.041;0.044;0.048;0.052;0.056;0.059;0.063;0.067;0.07;0.074;0.078;0.081;0.085;0.089;0.201;0.203;0.204;0.206;0.207;0.208;0.21;0.211;0.213;0.214;0.215;0.217;0.218;0.219;0.221;0.222;0.224;0.225;0.226;0.228;0.229;0.231;0.232;0.233;0.254;0.258;0.262;0.266;0.27;0.274;0.278;0.282;0.286;0.29;0.294;0.298;0.303;0.307;0.311;0.315;0.319;0.323;0.327;0.331;0.335;0.339;0.452;0.453;0.455;0.456;0.458;0.459;0.461;0.462;0.464;0.465;0.467;0.468;0.47;0.471;0.473;0.474;0.476;0.477;0.479;0.48;0.482;0.483;0.503;0.506;0.509;0.512;0.515;0.518;0.521;0.525;0.528;0.531;0.534;0.537;0.54;0.543;0.546;0.549;0.552;0.555;0.558;0.561;0.564;0.567;0.57;0.574;0.577;0.58;0.583;0.586;0.589;0.701;0.702;0.703;0.705;0.706;0.707;0.708;0.709;0.71;0.711;0.713;0.714;0.715;0.716;0.717;0.718;0.72;0.721;0.722;0.723;0.724;0.725;0.726;0.728;0.729;0.73;0.731;0.732;0.733;0.753;0.756;0.759;0.762;0.765;0.768;0.771;0.775;0.778;0.781;0.784;0.787;0.79;0.793;0.796;0.799;0.802;0.805;0.808;0.811;0.814;0.817;0.82;0.824;0.827;0.83;0.833;0.836;0.839;0.951;0.952;0.953;0.955;0.956;0.957;0.958;0.959;0.96;0.961;0.963;0.964;0.965;0.966;0.967;0.968;0.97;0.971;0.972;0.973;0.974;0.975;0.976;0.978;0.979;0.98;0.981;0.982;0.983;1.0" values="66;79;92;106;119;132;145;158;172;185;198;211;224;238;251;264;277;290;304;317;330;343;356;370;383;370;356;343;330;317;304;290;277;264;251;238;224;211;198;185;172;158;145;132;119;106;92;79;66;79;92;106;119;132;145;158;172;185;198;211;224;238;251;264;277;290;304;317;330;343;356;343;330;317;304;290;277;264;251;238;224;211;198;185;172;158;145;132;119;106;92;79;66;79;92;106;119;132;145;158;172;185;198;211;224;238;251;264;277;290;304;317;330;343;356;370;383;396;409;422;436;449;436;422;409;396;383;370;356;343;330;317;304;290;277;264;251;238;224;211;198;185;172;158;145;132;119;106;92;79;66;79;92;106;119;132;145;158;172;185;198;211;224;238;251;264;277;290;304;317;330;343;356;370;383;396;409;422;436;449;436;422;409;396;383;370;356;343;330;317;304;290;277;264;251;238;224;211;198;185;172;158;145;132;119;106;92;79;66;66"/></rect>
+<text x="62" y="282" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="14" fill="#94a3b8" letter-spacing="1.5">@CpMiko2005pl · Politechnika Białostocka · gamedev / desktop / AI</text>
+<rect y="312" width="1200" height="48" fill="#000" opacity=".45"/>
+<path d="M0 312H1200" stroke="url(#tg2)" stroke-width="2"/>
+<g class="mq" font-family="Consolas,'DejaVu Sans Mono',Menlo,monospace" font-size="15" text-anchor="middle" lengthAdjust="spacingAndGlyphs"><g id="chips"><g class="h"><rect x="20" y="323" width="116" height="26" rx="13"/><text x="78" y="341" lengthAdjust="spacingAndGlyphs" textLength="90">#SZPONT_AI</text></g><g class="h"><rect x="154" y="323" width="224" height="26" rx="13"/><text x="266" y="341" lengthAdjust="spacingAndGlyphs" textLength="198">niech nasza bajka trwa</text></g><g class="c"><rect x="396" y="323" width="80" height="26" rx="13"/><text x="436" y="341" lengthAdjust="spacingAndGlyphs" textLength="54">#Unity</text></g><g class="c"><rect x="494" y="323" width="89" height="26" rx="13"/><text x="538" y="341" lengthAdjust="spacingAndGlyphs" textLength="63">#CSharp</text></g><g class="c"><rect x="601" y="323" width="107" height="26" rx="13"/><text x="654" y="341" lengthAdjust="spacingAndGlyphs" textLength="81">#Electron</text></g><g class="c"><rect x="726" y="323" width="98" height="26" rx="13"/><text x="775" y="341" lengthAdjust="spacingAndGlyphs" textLength="72">#SwiftUI</text></g><g class="c"><rect x="842" y="323" width="89" height="26" rx="13"/><text x="886" y="341" lengthAdjust="spacingAndGlyphs" textLength="63">#FFmpeg</text></g><g class="c"><rect x="949" y="323" width="98" height="26" rx="13"/><text x="998" y="341" lengthAdjust="spacingAndGlyphs" textLength="72">#Whisper</text></g><g class="c"><rect x="1065" y="323" width="89" height="26" rx="13"/><text x="1110" y="341" lengthAdjust="spacingAndGlyphs" textLength="63">#WebGL2</text></g><g class="c"><rect x="1172" y="323" width="125" height="26" rx="13"/><text x="1234" y="341" lengthAdjust="spacingAndGlyphs" textLength="99">#SpringBoot</text></g><g class="c"><rect x="1315" y="323" width="98" height="26" rx="13"/><text x="1364" y="341" lengthAdjust="spacingAndGlyphs" textLength="72">#ThreeJS</text></g><g class="c"><rect x="1431" y="323" width="89" height="26" rx="13"/><text x="1476" y="341" lengthAdjust="spacingAndGlyphs" textLength="63">#Python</text></g><g class="c"><rect x="1538" y="323" width="98" height="26" rx="13"/><text x="1587" y="341" lengthAdjust="spacingAndGlyphs" textLength="72">#gamedev</text></g><g class="c"><rect x="1654" y="323" width="125" height="26" rx="13"/><text x="1716" y="341" lengthAdjust="spacingAndGlyphs" textLength="99">#procedural</text></g><g class="c"><rect x="1797" y="323" width="116" height="26" rx="13"/><text x="1855" y="341" lengthAdjust="spacingAndGlyphs" textLength="90">bagno peek</text></g><g class="c"><rect x="1931" y="323" width="89" height="26" rx="13"/><text x="1976" y="341" lengthAdjust="spacingAndGlyphs" textLength="63">#horror</text></g><g class="c"><rect x="2038" y="323" width="71" height="26" rx="13"/><text x="2074" y="341" lengthAdjust="spacingAndGlyphs" textLength="45">#maze</text></g></g><use href="#chips" x="2107"/>
+</g>
+<g transform="skewX(-20)"><rect class="sweep" x="0" y="0" width="160" height="360" fill="#fff" opacity=".05"/></g>
+<rect width="1200" height="360" fill="url(#scan)"/>
+<rect width="1200" height="360" fill="url(#vig)"/>
+</g>
+<rect x="1" y="1" width="1198" height="358" rx="18" fill="none" stroke="url(#tg2)" stroke-opacity=".6" stroke-width="2"/>
+</svg>
